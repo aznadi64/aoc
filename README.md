@@ -1,0 +1,10 @@
+# Advent of Code
+
+## 2022
+
+| Day | Problem                                                        | Solution                     |
+| --- | -------------------------------------------------------------- | ---------------------------- |
+| 1   | [Calorie Counting](https://adventofcode.com/2022/day/1)        | [main.go](./2022/01/main.go) |
+| 2   | [Rock Paper Scissors](https://adventofcode.com/2022/day/2)     | [main.go](./2022/02/main.go) |
+| 3   | [Rucksack Reorganization](https://adventofcode.com/2022/day/3) | [main.go](./2022/03/main.go) |
+| 4   | [Camp Cleanup](https://adventofcode.com/2022/day/4)            | [main.go](./2022/04/main.go) |
