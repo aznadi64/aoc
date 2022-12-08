@@ -10,3 +10,4 @@
 | 4   | [Camp Cleanup](https://adventofcode.com/2022/day/4)            | [main.go](./2022/04/main.go) |
 | 5   | [Supply Stacks](https://adventofcode.com/2022/day/5)           | [main.go](./2022/05/main.go) |
 | 6   | [Tuning Trouble](https://adventofcode.com/2022/day/6)          | [main.go](./2022/06/main.go) |
+| 7   | [No Space Left On Device](https://adventofcode.com/2022/day/7) | [main.go](./2022/07/main.go) |
