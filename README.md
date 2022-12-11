@@ -11,3 +11,4 @@
 | 5   | [Supply Stacks](https://adventofcode.com/2022/day/5)           | [main.go](./2022/05/main.go) |
 | 6   | [Tuning Trouble](https://adventofcode.com/2022/day/6)          | [main.go](./2022/06/main.go) |
 | 7   | [No Space Left On Device](https://adventofcode.com/2022/day/7) | [main.go](./2022/07/main.go) |
+| 8   | [Treetop Tree House](https://adventofcode.com/2022/day/8)      | [main.go](./2022/08/main.go) |
