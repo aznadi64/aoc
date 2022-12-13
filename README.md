@@ -13,3 +13,4 @@
 | 7   | [No Space Left On Device](https://adventofcode.com/2022/day/7) | [main.go](./2022/07/main.go) |
 | 8   | [Treetop Tree House](https://adventofcode.com/2022/day/8)      | [main.go](./2022/08/main.go) |
 | 9   | [Rope Bridge](https://adventofcode.com/2022/day/9)             | [main.go](./2022/09/main.go) |
+| 10  | [Cathode-Ray Tube](https://adventofcode.com/2022/day/10)       | [main.go](./2022/10/main.go) |
