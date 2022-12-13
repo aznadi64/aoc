@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+
+find . -name "main.go" | sort | xargs dirname | while read -r dir; do
+  echo -e "${dir#./}\n-------"
+  go run "$dir"
+  echo ""
+done
