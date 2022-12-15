@@ -1,6 +1,7 @@
 package aoc
 
 import (
+	"bytes"
 	"os"
 	"strconv"
 	"strings"
@@ -16,6 +17,10 @@ func ReadLines(input string) []string {
 
 func Lines(data []byte) []string {
 	return strings.Split(strings.TrimSpace(string(data)), "\n")
+}
+
+func Grid(data []byte) [][]byte {
+	return bytes.Split(bytes.TrimSpace(data), []byte{'\n'})
 }
 
 func Atoi(s string) int {
