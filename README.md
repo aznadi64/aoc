@@ -1,5 +1,11 @@
 # Advent of Code
 
+## 2023
+
+| Day | Problem                                            | Solution                     |
+| --- | -------------------------------------------------- | ---------------------------- |
+| 1   | [Trebuchet?!](https://adventofcode.com/2023/day/1) | [main.go](./2023/01/main.go) |
+
 ## 2022
 
 | Day | Problem                                                         | Solution                     |
