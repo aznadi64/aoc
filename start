@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+
+# Usage: ./start <year> <day>
+
+year=$1
+day=$(printf "%d" "$2")
+dir="$year/$(printf "%02d" "$day")"
+session=$(cat .session)
+
+mkdir -p "$dir" || exit
+cd "$dir" || exit
+
+curl -s "https://adventofcode.com/$year/day/$day/input" --cookie "session=${session}" -o input
+
+touch sample
+
+echo 'package main
+
+import (
+	_ "embed"
+	"fmt"
+
+	"github.com/aznadi64/aoc"
+)
+
+//go:embed input
+var input []byte
+
+var lines = aoc.Lines(input)
+
+func main() {
+	for _, line := range lines {
+		fmt.Println(line)
+	}
+}' >main.go
