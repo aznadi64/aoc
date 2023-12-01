@@ -24,3 +24,4 @@
 | 12  | [Hill Climbing Algorithm](https://adventofcode.com/2022/day/12) | [main.go](./2022/12/main.go) |
 | 13  | [Distress Signal](https://adventofcode.com/2022/day/13)         | [main.go](./2022/13/main.go) |
 | 14  | [Regolith Reservoir](https://adventofcode.com/2022/day/14)      | [main.go](./2022/14/main.go) |
+| 15  | [Beacon Exclusion Zone](https://adventofcode.com/2022/day/15)   | [main.go](./2022/15/main.go) |
