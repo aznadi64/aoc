@@ -7,6 +7,7 @@
 | 1   | [Trebuchet?!](https://adventofcode.com/2023/day/1)    | [main.go](./2023/01/main.go) |
 | 2   | [Cube Conundrum](https://adventofcode.com/2023/day/2) | [main.go](./2023/02/main.go) |
 | 3   | [Gear Ratios](https://adventofcode.com/2023/day/3)    | [main.go](./2023/03/main.go) |
+| 4   | [Scratchcards](https://adventofcode.com/2023/day/4)   | [main.go](./2023/04/main.go) |
 
 ## 2022
 
