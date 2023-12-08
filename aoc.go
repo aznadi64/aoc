@@ -37,3 +37,18 @@ func Abs(n int) int {
 	}
 	return -n
 }
+
+func GCD(a, b int) int {
+	for b != 0 {
+		a, b = b, a%b
+	}
+	return a
+}
+
+func LCM(nums []int) int {
+	lcm := 1
+	for i := 0; i < len(nums); i++ {
+		lcm *= nums[i] / GCD(lcm, nums[i])
+	}
+	return lcm
+}
