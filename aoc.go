@@ -52,3 +52,29 @@ func LCM(nums []int) int {
 	}
 	return lcm
 }
+
+type Set[T comparable] map[T]struct{}
+
+func NewSet[T comparable](elems ...T) Set[T] {
+	s := Set[T]{}
+	for _, b := range elems {
+		s[b] = struct{}{}
+	}
+	return s
+}
+
+func (s Set[T]) Add(e T) {
+	s[e] = struct{}{}
+}
+
+func (s Set[T]) Has(e T) bool {
+	_, ok := s[e]
+	return ok
+}
+
+func (s Set[T]) One() T {
+	for b := range s {
+		return b
+	}
+	panic("empty set")
+}
