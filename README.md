@@ -16,6 +16,7 @@
 | 10  | [Pipe Maze](https://adventofcode.com/2023/day/10)                      | [main.go](./2023/10/main.go) |
 | 11  | [Cosmic Expansion](https://adventofcode.com/2023/day/11)               | [main.go](./2023/11/main.go) |
 | 12  | [Hot Springs](https://adventofcode.com/2023/day/12)                    | [main.go](./2023/12/main.go) |
+| 13  | [Point of Incidence](https://adventofcode.com/2023/day/13)             | [main.go](./2023/13/main.go) |
 
 ## 2022
 
