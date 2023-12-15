@@ -18,6 +18,7 @@
 | 12  | [Hot Springs](https://adventofcode.com/2023/day/12)                    | [main.go](./2023/12/main.go) |
 | 13  | [Point of Incidence](https://adventofcode.com/2023/day/13)             | [main.go](./2023/13/main.go) |
 | 14  | [Parabolic Reflector Dish](https://adventofcode.com/2023/day/14)       | [main.go](./2023/14/main.go) |
+| 15  | [Lens Library](https://adventofcode.com/2023/day/15)                   | [main.go](./2023/15/main.go) |
 
 ## 2022
 
