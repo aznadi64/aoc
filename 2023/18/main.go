@@ -14,16 +14,16 @@ var input []byte
 
 var lines = aoc.Lines(input)
 
-func area(x, y []int, boundary int) int {
+func area(xs, ys []int, boundary int) int {
 	// https://en.wikipedia.org/wiki/Shoelace_formula
-	n := len(x)
+	n := len(xs)
 
 	area := 0
 	for i := 1; i < n-1; i++ {
-		area += x[i] * (y[i-1] - y[i+1])
+		area += xs[i] * (ys[i-1] - ys[i+1])
 	}
-	area += x[0] * (y[n-1] - y[1])
-	area += x[n-1] * (y[n-2] - y[0])
+	area += xs[0] * (ys[n-1] - ys[1])
+	area += xs[n-1] * (ys[n-2] - ys[0])
 	area /= 2
 	area = max(area, -area)
 
