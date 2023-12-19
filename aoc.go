@@ -15,12 +15,20 @@ func ReadLines(input string) []string {
 	return strings.Split(strings.TrimSpace(string(data)), "\n")
 }
 
-func Lines(data []byte) []string {
-	return strings.Split(strings.TrimSpace(string(data)), "\n")
+func Lines(input []byte) []string {
+	return strings.Split(strings.TrimSpace(string(input)), "\n")
 }
 
-func Grid(data []byte) [][]byte {
-	return bytes.Split(bytes.TrimSpace(data), []byte{'\n'})
+func Grid(input []byte) [][]byte {
+	return bytes.Split(bytes.TrimSpace(input), []byte{'\n'})
+}
+
+func Lines2(input []byte) ([]string, []string) {
+	parts := strings.Split(strings.TrimSpace(string(input)), "\n\n")
+	if len(parts) != 2 {
+		panic("too many chunks")
+	}
+	return strings.Split(parts[0], "\n"), strings.Split(parts[1], "\n")
 }
 
 func Atoi(s string) int {
