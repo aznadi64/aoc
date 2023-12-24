@@ -25,6 +25,7 @@
 | 19  | [Aplenty](https://adventofcode.com/2023/day/19)                        | [main.go (part 1)](./2023/19/main.go) |
 | 20  | [Pulse Propagation](https://adventofcode.com/2023/day/20)              | [main.go](./2023/20/main.go)          |
 | 21  | [Step Counter](https://adventofcode.com/2023/day/21)                   | [main.go (part 1)](./2023/21/main.go) |
+| 24  | [Never Tell Me The Odds](https://adventofcode.com/2023/day/24)         | [main.go](./2023/24/main.go)          |
 
 ## 2022
 
