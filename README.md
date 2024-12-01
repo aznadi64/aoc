@@ -1,5 +1,11 @@
 # Advent of Code
 
+## 2024
+
+| Day | Problem                                                   | Solution                                                            |
+| --- | --------------------------------------------------------- | ------------------------------------------------------------------- |
+| 1   | [Historian Hysteria](https://adventofcode.com/2024/day/1) | [main.go](./2024/01/main.go) <br/> [main.odin](./2024/01/main.odin) |
+
 ## 2023
 
 | Day | Problem                                                                | Solution                              |
