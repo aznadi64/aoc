@@ -5,7 +5,7 @@
 | Day | Problem                                                   | Solution                                                                                                                                    |
 | --- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | [Historian Hysteria](https://adventofcode.com/2024/day/1) | [main.go](./2024/01/main.go) <br/> [main.odin](./2024/01/main.odin) <br/> [main.jai](./2024/01/main.jai) <br/> [main.ml](./2024/01/main.ml) |
-| 2   | [Red-Nosed Reports](https://adventofcode.com/2024/day/2)  | [main.go](./2024/02/main.go)                                                                                                                |
+| 2   | [Red-Nosed Reports](https://adventofcode.com/2024/day/2)  | [main.go](./2024/02/main.go) <br/> [main.jai](./2024/01/main.jai)                                                                           |
 
 ## 2023
 
