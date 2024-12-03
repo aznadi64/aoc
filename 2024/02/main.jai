@@ -13,7 +13,7 @@ parse :: () {
     }
 }
 
-is_safe :: (report : [..]int) -> bool {
+is_safe :: (report: [..]int) -> bool {
     d0 := report[1] - report[0];
     for i : 1..report.count-1 {
         d := report[i] - report[i-1];
@@ -34,7 +34,7 @@ part1 :: () {
     print("%\n", sum);
 }
 
-is_safe_with_dampener :: (report : [..]int) -> bool {
+is_safe_with_dampener :: (report: [..]int) -> bool {
     if is_safe(report) {
         return true;
     }
