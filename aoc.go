@@ -55,8 +55,8 @@ func GCD(a, b int) int {
 
 func LCM(nums []int) int {
 	lcm := 1
-	for i := 0; i < len(nums); i++ {
-		lcm *= nums[i] / GCD(lcm, nums[i])
+	for _, num := range nums {
+		lcm *= num / GCD(lcm, num)
 	}
 	return lcm
 }
@@ -65,14 +65,17 @@ type Set[T comparable] map[T]struct{}
 
 func NewSet[T comparable](elems ...T) Set[T] {
 	s := Set[T]{}
-	for _, b := range elems {
-		s[b] = struct{}{}
+	for _, e := range elems {
+		s[e] = struct{}{}
 	}
 	return s
 }
 
-func (s Set[T]) Add(e T) {
-	s[e] = struct{}{}
+func (s *Set[T]) Add(e T) {
+	if *s == nil {
+		*s = Set[T]{}
+	}
+	(*s)[e] = struct{}{}
 }
 
 func (s Set[T]) Has(e T) bool {

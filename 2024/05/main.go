@@ -13,31 +13,39 @@ import (
 var input []byte
 
 var (
-	rules   map[string][]string
-	updates [][]string
+	rules   aoc.Set[int]
+	updates [][]int
 )
 
+// Encodes that page a must be printed before page b.
+func ruleKey(a, b int) int { return a*100 + b }
+
 func init() {
-	lines1, lines2 := aoc.Lines2(input)
-	rules = map[string][]string{}
-	for _, line := range lines1 {
-		lr := strings.Split(line, "|")
-		rules[lr[0]] = append(rules[lr[0]], lr[1])
+	ruleLines, updateLines := aoc.Lines2(input)
+	for _, line := range ruleLines {
+		pages := strings.Split(line, "|")
+		a := aoc.Atoi(pages[0])
+		b := aoc.Atoi(pages[1])
+		rules.Add(ruleKey(a, b))
 	}
-	updates = make([][]string, len(lines2))
-	for i, line := range lines2 {
-		updates[i] = strings.Split(line, ",")
+	updates = make([][]int, len(updateLines))
+	for i, line := range updateLines {
+		pages := strings.Split(line, ",")
+		updates[i] = make([]int, len(pages))
+		for j, p := range pages {
+			updates[i][j] = aoc.Atoi(p)
+		}
 	}
 }
 
-func cmp(a, b string) int {
-	if slices.Contains(rules[a], b) {
+func cmp(a, b int) int {
+	if rules.Has(ruleKey(a, b)) {
 		return -1
 	}
 	return 1
 }
 
-func check(u []string) bool {
+func isOrdered(u []int) bool {
 	for i := 1; i < len(u); i++ {
 		if cmp(u[i-1], u[i]) > 0 {
 			return false
@@ -49,8 +57,8 @@ func check(u []string) bool {
 func part1() {
 	sum := 0
 	for _, u := range updates {
-		if check(u) {
-			sum += aoc.Atoi(u[len(u)/2])
+		if isOrdered(u) {
+			sum += u[len(u)/2]
 		}
 	}
 	fmt.Println(sum)
@@ -59,9 +67,9 @@ func part1() {
 func part2() {
 	sum := 0
 	for _, u := range updates {
-		if !check(u) {
+		if !isOrdered(u) {
 			slices.SortFunc(u, cmp)
-			sum += aoc.Atoi(u[len(u)/2])
+			sum += u[len(u)/2]
 		}
 	}
 	fmt.Println(sum)
