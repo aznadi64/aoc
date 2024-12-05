@@ -39,9 +39,9 @@ is_ordered :: (u: [..]int) -> bool {
 
 part1 :: () {
     sum := 0;
-    for updates {
-        if is_ordered(it) {
-            sum += it[it.count/2];
+    for u : updates {
+        if is_ordered(u) {
+            sum += u[u.count/2];
         }
     }
     print("%\n", sum);
