@@ -9,7 +9,7 @@
 | 3   | [Mull It Over](https://adventofcode.com/2024/day/3)       | [main.go](./2024/03/main.go), [main.jai](./2024/03/main.jai)                                                                 |
 | 4   | [Ceres Search](https://adventofcode.com/2024/day/4)       | [main.go](./2024/04/main.go), [main.jai](./2024/04/main.jai), [main.ml](./2024/04/main.ml)                                   |
 | 5   | [Print Queue](https://adventofcode.com/2024/day/5)        | [main.go](./2024/05/main.go), [main.jai](./2024/05/main.jai), [main.ml](./2024/05/main.ml)                                   |
-| 6   | [Guard Gallivant](https://adventofcode.com/2024/day/6)    | [main.go](./2024/06/main.go)                                                                                                 |
+| 6   | [Guard Gallivant](https://adventofcode.com/2024/day/6)    | [main.go](./2024/06/main.go), [main.jai](./2024/05/main.jai)                                                                 |
 
 ## 2023
 
