@@ -1,0 +1,4 @@
+(executable
+ (public_name 2024-07)
+ (name main)
+ (libraries base stdio))
