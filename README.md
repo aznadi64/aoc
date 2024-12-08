@@ -2,15 +2,16 @@
 
 ## 2024
 
-| Day | Problem                                                   | Solution                                                                                                                     |
-| --- | --------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 1   | [Historian Hysteria](https://adventofcode.com/2024/day/1) | [main.go](./2024/01/main.go), [main.odin](./2024/01/main.odin), [main.jai](./2024/01/main.jai), [main.ml](./2024/01/main.ml) |
-| 2   | [Red-Nosed Reports](https://adventofcode.com/2024/day/2)  | [main.go](./2024/02/main.go), [main.jai](./2024/02/main.jai)                                                                 |
-| 3   | [Mull It Over](https://adventofcode.com/2024/day/3)       | [main.go](./2024/03/main.go), [main.jai](./2024/03/main.jai)                                                                 |
-| 4   | [Ceres Search](https://adventofcode.com/2024/day/4)       | [main.go](./2024/04/main.go), [main.jai](./2024/04/main.jai), [main.ml](./2024/04/main.ml)                                   |
-| 5   | [Print Queue](https://adventofcode.com/2024/day/5)        | [main.go](./2024/05/main.go), [main.jai](./2024/05/main.jai), [main.ml](./2024/05/main.ml)                                   |
-| 6   | [Guard Gallivant](https://adventofcode.com/2024/day/6)    | [main.go](./2024/06/main.go), [main.jai](./2024/06/main.jai)                                                                 |
-| 7   | [Bridge Repair](https://adventofcode.com/2024/day/7)      | [main.go](./2024/07/main.go), [main.jai](./2024/07/main.jai), [main.ml](./2024/07/main.ml)                                   |
+| Day | Problem                                                      | Solution                                                                                                                     |
+| --- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| 1   | [Historian Hysteria](https://adventofcode.com/2024/day/1)    | [main.go](./2024/01/main.go), [main.odin](./2024/01/main.odin), [main.jai](./2024/01/main.jai), [main.ml](./2024/01/main.ml) |
+| 2   | [Red-Nosed Reports](https://adventofcode.com/2024/day/2)     | [main.go](./2024/02/main.go), [main.jai](./2024/02/main.jai)                                                                 |
+| 3   | [Mull It Over](https://adventofcode.com/2024/day/3)          | [main.go](./2024/03/main.go), [main.jai](./2024/03/main.jai)                                                                 |
+| 4   | [Ceres Search](https://adventofcode.com/2024/day/4)          | [main.go](./2024/04/main.go), [main.jai](./2024/04/main.jai), [main.ml](./2024/04/main.ml)                                   |
+| 5   | [Print Queue](https://adventofcode.com/2024/day/5)           | [main.go](./2024/05/main.go), [main.jai](./2024/05/main.jai), [main.ml](./2024/05/main.ml)                                   |
+| 6   | [Guard Gallivant](https://adventofcode.com/2024/day/6)       | [main.go](./2024/06/main.go), [main.jai](./2024/06/main.jai)                                                                 |
+| 7   | [Bridge Repair](https://adventofcode.com/2024/day/7)         | [main.go](./2024/07/main.go), [main.jai](./2024/07/main.jai), [main.ml](./2024/07/main.ml)                                   |
+| 8   | [Resonant Collinearity](https://adventofcode.com/2024/day/8) | [main.c](./2024/08/main.c)                                                                                                   |
 
 ## 2023
 
