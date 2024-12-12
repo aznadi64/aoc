@@ -15,6 +15,7 @@
 | 9   | [Disk Fragmenter](https://adventofcode.com/2024/day/9)       | [main.c](./2024/09/main.c)                                                                                                   |
 | 10  | [Hoof It](https://adventofcode.com/2024/day/10)              | [main.jai](./2024/10/main.jai)                                                                                               |
 | 11  | [Plutonian Pebbles](https://adventofcode.com/2024/day/11)    | [main.go](./2024/11/main.go)                                                                                                 |
+| 12  | [Garden Groups](https://adventofcode.com/2024/day/12)        | [main.go](./2024/12/main.go)                                                                                                 |
 
 ## 2023
 
