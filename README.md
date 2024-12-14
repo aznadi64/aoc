@@ -17,6 +17,7 @@
 | 11  | [Plutonian Pebbles](https://adventofcode.com/2024/day/11)    | [main.go](./2024/11/main.go)                                                                                                 |
 | 12  | [Garden Groups](https://adventofcode.com/2024/day/12)        | [main.go](./2024/12/main.go)                                                                                                 |
 | 13  | [Claw Contraption](https://adventofcode.com/2024/day/13)     | [main.go](./2024/13/main.go)                                                                                                 |
+| 14  | [Restroom Redoubt](https://adventofcode.com/2024/day/14)     | [main.c](./2024/14/main.c)                                                                                                   |
 
 ## 2023
 
