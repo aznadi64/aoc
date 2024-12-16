@@ -19,6 +19,7 @@
 | 13  | [Claw Contraption](https://adventofcode.com/2024/day/13)     | [main.go](./2024/13/main.go)                                                                                                 |
 | 14  | [Restroom Redoubt](https://adventofcode.com/2024/day/14)     | [main.c](./2024/14/main.c)                                                                                                   |
 | 15  | [Warehouse Woes](https://adventofcode.com/2024/day/15)       | [main.jai (part 1)](./2024/15/main.jai)                                                                                      |
+| 16  | [Reindeer Maze](https://adventofcode.com/2024/day/16)        | [main.go (part 1)](./2024/16/main.go)                                                                                        |
 
 ## 2023
 
