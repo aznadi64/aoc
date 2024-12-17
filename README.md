@@ -2,24 +2,25 @@
 
 ## 2024
 
-| Day | Problem                                                      | Solution                                                                                                                     |
-| --- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| 1   | [Historian Hysteria](https://adventofcode.com/2024/day/1)    | [main.go](./2024/01/main.go), [main.odin](./2024/01/main.odin), [main.jai](./2024/01/main.jai), [main.ml](./2024/01/main.ml) |
-| 2   | [Red-Nosed Reports](https://adventofcode.com/2024/day/2)     | [main.go](./2024/02/main.go), [main.jai](./2024/02/main.jai)                                                                 |
-| 3   | [Mull It Over](https://adventofcode.com/2024/day/3)          | [main.go](./2024/03/main.go), [main.jai](./2024/03/main.jai)                                                                 |
-| 4   | [Ceres Search](https://adventofcode.com/2024/day/4)          | [main.go](./2024/04/main.go), [main.jai](./2024/04/main.jai), [main.ml](./2024/04/main.ml)                                   |
-| 5   | [Print Queue](https://adventofcode.com/2024/day/5)           | [main.go](./2024/05/main.go), [main.jai](./2024/05/main.jai), [main.ml](./2024/05/main.ml)                                   |
-| 6   | [Guard Gallivant](https://adventofcode.com/2024/day/6)       | [main.go](./2024/06/main.go), [main.jai](./2024/06/main.jai)                                                                 |
-| 7   | [Bridge Repair](https://adventofcode.com/2024/day/7)         | [main.go](./2024/07/main.go), [main.jai](./2024/07/main.jai), [main.ml](./2024/07/main.ml)                                   |
-| 8   | [Resonant Collinearity](https://adventofcode.com/2024/day/8) | [main.c](./2024/08/main.c)                                                                                                   |
-| 9   | [Disk Fragmenter](https://adventofcode.com/2024/day/9)       | [main.c](./2024/09/main.c)                                                                                                   |
-| 10  | [Hoof It](https://adventofcode.com/2024/day/10)              | [main.jai](./2024/10/main.jai)                                                                                               |
-| 11  | [Plutonian Pebbles](https://adventofcode.com/2024/day/11)    | [main.go](./2024/11/main.go)                                                                                                 |
-| 12  | [Garden Groups](https://adventofcode.com/2024/day/12)        | [main.go](./2024/12/main.go)                                                                                                 |
-| 13  | [Claw Contraption](https://adventofcode.com/2024/day/13)     | [main.go](./2024/13/main.go)                                                                                                 |
-| 14  | [Restroom Redoubt](https://adventofcode.com/2024/day/14)     | [main.c](./2024/14/main.c)                                                                                                   |
-| 15  | [Warehouse Woes](https://adventofcode.com/2024/day/15)       | [main.jai (part 1)](./2024/15/main.jai)                                                                                      |
-| 16  | [Reindeer Maze](https://adventofcode.com/2024/day/16)        | [main.go (part 1)](./2024/16/main.go)                                                                                        |
+| Day | Problem                                                        | Solution                                                                                                                     |
+| --- | -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| 1   | [Historian Hysteria](https://adventofcode.com/2024/day/1)      | [main.go](./2024/01/main.go), [main.odin](./2024/01/main.odin), [main.jai](./2024/01/main.jai), [main.ml](./2024/01/main.ml) |
+| 2   | [Red-Nosed Reports](https://adventofcode.com/2024/day/2)       | [main.go](./2024/02/main.go), [main.jai](./2024/02/main.jai)                                                                 |
+| 3   | [Mull It Over](https://adventofcode.com/2024/day/3)            | [main.go](./2024/03/main.go), [main.jai](./2024/03/main.jai)                                                                 |
+| 4   | [Ceres Search](https://adventofcode.com/2024/day/4)            | [main.go](./2024/04/main.go), [main.jai](./2024/04/main.jai), [main.ml](./2024/04/main.ml)                                   |
+| 5   | [Print Queue](https://adventofcode.com/2024/day/5)             | [main.go](./2024/05/main.go), [main.jai](./2024/05/main.jai), [main.ml](./2024/05/main.ml)                                   |
+| 6   | [Guard Gallivant](https://adventofcode.com/2024/day/6)         | [main.go](./2024/06/main.go), [main.jai](./2024/06/main.jai)                                                                 |
+| 7   | [Bridge Repair](https://adventofcode.com/2024/day/7)           | [main.go](./2024/07/main.go), [main.jai](./2024/07/main.jai), [main.ml](./2024/07/main.ml)                                   |
+| 8   | [Resonant Collinearity](https://adventofcode.com/2024/day/8)   | [main.c](./2024/08/main.c)                                                                                                   |
+| 9   | [Disk Fragmenter](https://adventofcode.com/2024/day/9)         | [main.c](./2024/09/main.c)                                                                                                   |
+| 10  | [Hoof It](https://adventofcode.com/2024/day/10)                | [main.jai](./2024/10/main.jai)                                                                                               |
+| 11  | [Plutonian Pebbles](https://adventofcode.com/2024/day/11)      | [main.go](./2024/11/main.go)                                                                                                 |
+| 12  | [Garden Groups](https://adventofcode.com/2024/day/12)          | [main.go](./2024/12/main.go)                                                                                                 |
+| 13  | [Claw Contraption](https://adventofcode.com/2024/day/13)       | [main.go](./2024/13/main.go)                                                                                                 |
+| 14  | [Restroom Redoubt](https://adventofcode.com/2024/day/14)       | [main.c](./2024/14/main.c)                                                                                                   |
+| 15  | [Warehouse Woes](https://adventofcode.com/2024/day/15)         | [main.jai (part 1)](./2024/15/main.jai)                                                                                      |
+| 16  | [Reindeer Maze](https://adventofcode.com/2024/day/16)          | [main.go (part 1)](./2024/16/main.go)                                                                                        |
+| 17  | [Chronospatial Computer](https://adventofcode.com/2024/day/17) | [main.ml](./2024/17/main.ml)                                                                                                 |
 
 ## 2023
 
