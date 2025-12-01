@@ -1,0 +1,3 @@
+(executable
+ (public_name 2025-01)
+ (name main))

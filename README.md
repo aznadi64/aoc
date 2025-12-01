@@ -1,5 +1,13 @@
 # Advent of Code
 
+## 2025
+
+Only 12 puzzles this year.
+
+| Day | Problem                                                | Solution                     |
+| --- | ------------------------------------------------------ | ---------------------------- |
+| 1   | [Secret Entrance](https://adventofcode.com/2025/day/1) | [main.ml](./2025/01/main.ml) |
+
 ## 2024
 
 | Day | Problem                                                        | Solution                                                                                                                     |
