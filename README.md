@@ -7,6 +7,7 @@ Only 12 puzzles this year.
 | Day | Problem                                                | Solution                     |
 | --- | ------------------------------------------------------ | ---------------------------- |
 | 1   | [Secret Entrance](https://adventofcode.com/2025/day/1) | [main.ml](./2025/01/main.ml) |
+| 2   | [Gift Shop](https://adventofcode.com/2025/day/2)       | [main.go](./2025/02/main.go) |
 
 ## 2024
 
