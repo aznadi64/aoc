@@ -4,11 +4,12 @@
 
 Only 12 puzzles this year.
 
-| Day | Problem                                                | Solution                       |
-| --- | ------------------------------------------------------ | ------------------------------ |
-| 1   | [Secret Entrance](https://adventofcode.com/2025/day/1) | [main.ml](./2025/01/main.ml)   |
-| 2   | [Gift Shop](https://adventofcode.com/2025/day/2)       | [main.go](./2025/02/main.go)   |
-| 2   | [Lobby](https://adventofcode.com/2025/day/3)           | [main.jai](./2025/03/main.jai) |
+| Day | Problem                                                    | Solution                         |
+| --- | ---------------------------------------------------------- | -------------------------------- |
+| 1   | [Secret Entrance](https://adventofcode.com/2025/day/1)     | [main.ml](./2025/01/main.ml)     |
+| 2   | [Gift Shop](https://adventofcode.com/2025/day/2)           | [main.go](./2025/02/main.go)     |
+| 3   | [Lobby](https://adventofcode.com/2025/day/3)               | [main.jai](./2025/03/main.jai)   |
+| 4   | [Printing Department](https://adventofcode.com/2025/day/4) | [main.odin](./2025/04/main.odin) |
 
 ## 2024
 
