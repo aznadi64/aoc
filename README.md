@@ -10,6 +10,7 @@ Only 12 puzzles this year.
 | 2   | [Gift Shop](https://adventofcode.com/2025/day/2)           | [main.go](./2025/02/main.go)     |
 | 3   | [Lobby](https://adventofcode.com/2025/day/3)               | [main.jai](./2025/03/main.jai)   |
 | 4   | [Printing Department](https://adventofcode.com/2025/day/4) | [main.odin](./2025/04/main.odin) |
+| 5   | [Cafeteria](https://adventofcode.com/2025/day/5)           | [main.c](./2025/05/main.c)       |
 
 ## 2024
 
