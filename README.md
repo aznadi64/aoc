@@ -12,6 +12,7 @@ Only 12 puzzles this year.
 | 4   | [Printing Department](https://adventofcode.com/2025/day/4) | [main.odin](./2025/04/main.odin) |
 | 5   | [Cafeteria](https://adventofcode.com/2025/day/5)           | [main.c](./2025/05/main.c)       |
 | 6   | [Trash Compactor](https://adventofcode.com/2025/day/6)     | [main.py](./2025/06/main.py)     |
+| 7   | [Laboratories](https://adventofcode.com/2025/day/7)        | [main.js](./2025/07/main.js)     |
 
 ## 2024
 
