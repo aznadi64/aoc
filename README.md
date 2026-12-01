@@ -1,5 +1,11 @@
 # Advent of Code
 
+## 2026
+
+| Day | Problem                                           | Solution                       |
+| --- | ------------------------------------------------- | ------------------------------ |
+| 1   | [Dusty Shed](https://adventofcode.com/2026/day/1) | [main.roc](./2026/01/main.roc) |
+
 ## 2025
 
 Only 12 puzzles this year.
